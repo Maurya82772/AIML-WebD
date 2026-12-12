@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Room Booking Form</title>
+</head>
+<body>
+    <h1 align="center">Hotel Room Boking Form</h1>    
+    <form align="center">
+        <fieldset>
+             <label for="name">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" required/><br/><br/>
+
+             <label for="email">Email:</label>
+            <input type="text" id="email" name="email" required/><br/><br/>
+
+             <label for="place">Place:</label>
+            <input type="text" id="place" name="place" required/><br/><br/>
+
+             <label for="Check-in">Check-in Date:</label>
+            <input type="Date" id="Check-in" name="Check-in" required/><br/><br/>
+
+             <label for="Check-out">Check-out Date:</label>
+            <input type="Date" id="Check-out" name="Check-out" required/><br/><br/>
+
+             <label for="room">Room Type:</label>
+            <select id="room" name="room" required>
+                <option value="single">Single Room</option>
+                <option value="double">Double Room</option>
+                <option value="tripal">Tripal Room</option>
+            </select><br/><br/>
+        
+             <label for="guest">Number of Guests:</label>
+            <input type="number" id="guests" name="guests" min="1" max="10" required/><br/><br/>
+
+             <label for="requests">Special Requests:</label><br/>
+            <textarea id="request" name="request" rows="4" cols="40" required></textarea><br/><br/>
+
+            <input type="submit" value="Book Now"/>
+            <input type="reset" value="Reset Form"/>
+
+        </fieldset>
+    </form>
+
+    <h3 align="right">Name:Piyush Kumar Maurya</h3>
+    <h3 align="right">Adm no:2026B15310279</h3>
+    <h3 align="right">Branch:CSE AIML-04</h3>
+</body>
+</html>
