@@ -1,0 +1,18 @@
+header{
+    background: rgb(191, 189, 191);
+    text-align: center;
+    padding: 10px;   
+}
+#web{
+    color: red;
+}
+.main1 span{
+    background: rgba(111, 111, 239, 0.534);
+    padding: 10px;
+    margin: 1px;
+}
+.main2 span{
+    background: lightgreen;
+    padding: 10px;
+    margin-top: 1px;
+}
