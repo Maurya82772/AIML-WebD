@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Menu Using Lists</title>
+    <style>
+        .navbar{
+            background-color: black;
+            padding: 10px;
+            width: 100%;
+            gap: 20px;
+            color:white ;
+        }
+        .unorder{
+            display: flex;
+            /* justify-content: space-between ;   */
+            list-style: none;
+            
+        }
+        .unorder li{
+            margin: 10px;
+        }
+        .unorder a{
+            text-decoration: none;
+            color: white;
+            font-size: 20px; 
+            padding: 20px;
+            
+        }
+    </style>
+</head> 
+<body>
+    <nav class="navbar">
+        <ul class="unorder">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Adout</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    
+</body>
+</html>
