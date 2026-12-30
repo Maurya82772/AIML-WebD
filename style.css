@@ -1,0 +1,13 @@
+.box{
+    width: 400px;
+    background: yellow;
+    padding: 2px;
+    border: 20px solid blue;
+    margin: 30px;
+    text-align: center;
+}
+body{
+    background-image:url("https://images.pexels.com/photos/531880/pexels-photo-531880.jpeg?cs=srgb&dl=pexels-pixabay-531880.jpg&fm=jpg");
+    height: 460px;
+    width: 260px;
+}
