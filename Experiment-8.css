@@ -1,0 +1,49 @@
+body{
+    margin: 20px;
+    background-color: aliceblue;
+}
+h2{
+    text-align: center;
+    padding: 8px;
+    background-color: black;
+    color: white;
+    margin-bottom: 12px;
+    width: 100%;
+    border-radius: 6px;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+} 
+.box{
+    background-color: white;
+    border-radius: 6px;
+    text-align: center;
+    width: 220px;
+    padding: 16px;
+    box-shadow: 0 4px 6px ;
+}
+.avatar{
+    background-color: rgb(85, 85, 231);
+    color: white;
+    width: 70px;
+    border-radius: 50%;
+    height: 70px;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 12px;
+    display: flex;
+}
+.name{
+    font-size: 18px;
+    font-weight: bold;
+}
+.detail{
+    color:lightslategray;
+    font-size: 14px;
+    margin: 2px;
+}
