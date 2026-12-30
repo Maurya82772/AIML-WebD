@@ -1,0 +1,37 @@
+body{
+    background-color:rgb(239, 235, 235);
+}
+h1{
+    text-align: center;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+.box{
+    background-color: white;
+    text-align: center;
+    width: 100%;
+    padding: 6px;
+    border-radius: 6px;
+}
+.image{
+    width: 260px;
+    height: 140px;
+}
+.price{
+    font-weight: bold;
+}
+@media(max-width:1024px)
+{
+    .grid{
+       grid-template-columns: repeat(2,1fr);
+    }
+}
+@media(max-width:600px)
+{
+    .grid{
+        grid-template-columns: 1fr;
+    }
+}
